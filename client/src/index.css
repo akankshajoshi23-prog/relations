@@ -1,0 +1,100 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background: #f0f2f5;
+  color: #1a1a2e;
+  min-height: 100vh;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  border: none;
+  border-radius: 6px;
+  padding: 7px 14px;
+  transition: all 0.15s;
+}
+
+button:hover { opacity: 0.85; transform: translateY(-1px); }
+button:active { transform: translateY(0); }
+
+input, select {
+  font-family: inherit;
+  font-size: 13px;
+  border: 1.5px solid #dde1e7;
+  border-radius: 6px;
+  padding: 7px 10px;
+  width: 100%;
+  outline: none;
+  background: #fff;
+  transition: border-color 0.15s;
+}
+
+input:focus, select:focus { border-color: #4f46e5; }
+
+.btn-primary { background: #4f46e5; color: #fff; }
+.btn-danger  { background: #ef4444; color: #fff; }
+.btn-success { background: #10b981; color: #fff; }
+.btn-warning { background: #f59e0b; color: #fff; }
+.btn-ghost   { background: #f1f5f9; color: #475569; border: 1.5px solid #dde1e7; }
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  border: 1.5px solid #e8eaf0;
+  padding: 18px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+}
+
+.badge {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 100px;
+  letter-spacing: 0.03em;
+}
+
+.badge-blue   { background: #eff6ff; color: #1d4ed8; }
+.badge-purple { background: #f5f3ff; color: #6d28d9; }
+.badge-green  { background: #ecfdf5; color: #065f46; }
+.badge-orange { background: #fff7ed; color: #c2410c; }
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  font-weight: 500;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: #f1f5f9;
+  color: #475569;
+  border: 1px solid #e2e8f0;
+}
+
+.section-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #94a3b8;
+  margin-bottom: 10px;
+}
+
+.rel-banner {
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.rel-one  { background: #eff6ff; color: #1d4ed8; border: 1.5px solid #bfdbfe; }
+.rel-many { background: #f5f3ff; color: #6d28d9; border: 1.5px solid #ddd6fe; }
