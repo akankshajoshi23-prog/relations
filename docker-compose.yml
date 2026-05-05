@@ -1,18 +1,32 @@
+version: "3.8"
+
 services:
-  app:
-    build: ./server
-    ports:
-      - "5000:5000"
-    environment:
-      - MONGO_URI=mongodb://db:27017/relations_demo
-    depends_on:
-      - db
-  db:
-    image: mongo:latest
+
+  mongo:
+    image: mongo
+    container_name: relations-mongo
     ports:
       - "27017:27017"
     volumes:
       - mongo-data:/data/db
+
+  backend:
+    build: ./server
+    container_name: relations-backend
+    ports:
+      - "5000:5000"
+    environment:
+      - MONGO_URI=mongodb://mongo:27017/relationsDB
+    depends_on:
+      - mongo
+
+  frontend:
+    build: ./client
+    container_name: relations-frontend
+    ports:
+      - "5173:5173"
+    depends_on:
+      - backend
 
 volumes:
   mongo-data:
