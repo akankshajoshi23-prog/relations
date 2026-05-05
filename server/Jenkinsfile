@@ -3,28 +3,14 @@ pipeline {
     stages {
         stage('Build Docker Images') {
             steps {
-                // 'bat' is for Windows Command Prompt
+                // Use 'bat' for Windows instead of 'sh'
                 bat 'docker-compose build'
             }
         }
         stage('Run Containers') {
             steps {
-                // Starts your Frontend, Backend, and DB
                 bat 'docker-compose up -d'
             }
-        }
-        stage('Verify Build') {
-            steps {
-                bat 'docker ps'
-            }
-        }
-    }
-    post {
-        success {
-            echo 'Deployment Successful! ✅'
-        }
-        failure {
-            echo 'Deployment Failed. Check Docker logs. ❌'
         }
     }
 }
